@@ -223,7 +223,7 @@ async function loginGoogle(){
                 provider:"google",
 
                 options:{
-                    redirectTo:"https://sellerbooksmbi.github.io/",
+                    redirectTo:window.location.origin + "/",
                     skipBrowserRedirect:true,
                     queryParams:{
                         prompt:"select_account"
@@ -253,7 +253,7 @@ async function loginGoogle(){
             provider:"google",
 
             options:{
-                redirectTo:"https://sellerbooksmbi.github.io/",
+                redirectTo:window.location.origin + "/",
 
                 queryParams:{
                     prompt:"select_account"
